@@ -1,0 +1,43 @@
+.container {
+    width: 40%;
+    margin: auto;
+    margin-top: 10%;
+    border: 1px solid black;
+    background-color: whitesmoke;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+}
+
+a {
+    display: block;
+    width: 50%;
+    text-align: center;
+    padding: 5px;
+}
+
+form {
+    padding: 1em;
+}
+
+.input {
+    display: flex;
+    flex-direction: column;
+    margin: 0.5em 0;
+}
+
+label>span {
+    color: indianred;
+    margin-left: 5px;
+}
+
+input[type='submit'] {
+    padding: 5px;
+    background-color: blue;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+}

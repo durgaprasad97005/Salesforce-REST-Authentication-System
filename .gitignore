@@ -1,0 +1,9 @@
+# Ignores the .env file because it has the client credentials which are sensitive data
+.env
+
+# Ignores the test file used to test the api calls and etc
+test-index.js
+
+# Ignores configuration file for Salesforce and node_modules directory
+.sfdx/
+node_modules/
