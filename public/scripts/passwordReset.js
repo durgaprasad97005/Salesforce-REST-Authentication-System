@@ -11,7 +11,7 @@ async function sendOtp(event) {
     const email = emailEle.value;
     document.querySelector('.password-container').style.display = 'block';
 
-    const response = await fetch('http://localhost:8080/otp', {
+    const response = await fetch('/otp', {
         method: 'POST', 
         headers: {
             'Content-Type': 'application/json'
@@ -60,7 +60,7 @@ async function resetPassword(event) {
         return;
     }
 
-    const response = await fetch('http://localhost:8080/changePassword', {
+    const response = await fetch('/changePassword', {
         method: 'POST', 
         headers: {
             'Content-Type': 'application/json'

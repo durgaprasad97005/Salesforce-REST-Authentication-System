@@ -1,7 +1,7 @@
 const ele = document.querySelector('h1');
 
 async function getInfo() {
-    const response = await fetch('http://localhost:8080/getInfo');
+    const response = await fetch('/getInfo');
 
     if(response.ok) {
         const data = await response.json();
